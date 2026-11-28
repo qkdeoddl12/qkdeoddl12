@@ -42,6 +42,7 @@
 
 - **Enterprise & Industrial Web Systems**
   - 제조·물류(MES, SCM), 스마트팜 대시보드, 비주얼 플로우차트 에디터 등 다수의 B2B·업무용 웹 애플리케이션 설계 및 구축 (`Vue.js`, `Java`, `Spring`, `JavaScript`)
+  - **정품 인증 및 QR/바코드 유통 추적 플랫폼(CheckID)** 풀스택 구축 — 관리자 어드민, 고객용 QR 스캔 인증 웹앱, 출고·패킹 스캔 및 대량 엑셀 처리 API (`Vue 3`, `TypeScript`, `Vuetify`, `Express`, `MySQL`, `Docker`, `Nginx`)
 - **Full-Stack Web Services & Platforms**
   - 예약·정산·커뮤니티 플랫폼(`band-room`), 실시간 데이터/금융 대시보드, 웹 기반 이미지 리터칭 스튜디오 및 사내 자동화 도구 개발 (`TypeScript`, `React`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`)
 - **macOS Native & Cross-Platform System Utilities**
@@ -71,8 +72,11 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
 
 **AI & Data Science**
@@ -102,6 +106,7 @@
 | **[BitMatch](https://github.com/qkdeoddl12/BitMatch)** | Apple Music, Spotify, YouTube 등에서 재생 중인 음원의 샘플레이트와 비트 뎁스에 맞춰 DAC 출력을 자동 동기화하는 macOS 메뉴바 앱 | `Swift` `SwiftUI` `Core Audio` |
 | **[Framend](https://github.com/qkdeoddl12/Framend)** | 카메라 SD 카드 이미지에서 사진, 파일 및 재생 가능한 영상 세그먼트를 읽기 전용으로 안전하게 복구하는 macOS/Windows 로컬 복구 도구 | `Rust` `Tauri` `exFAT` |
 | **[band-room](https://github.com/qkdeoddl12/band-room)** | 합주실·개인연습실 예약, 멤버·회비 정산, 오픈 잼 모집 및 공연 티켓을 통합 관리하는 밴드 커뮤니티 플랫폼 | `JavaScript` `FastAPI` `PostgreSQL` `Docker` |
+| **CheckID — 정품 인증 플랫폼** *(Private)* | 브랜드·클리닉·제품 관리, QR/바코드 매핑, 출고·패킹 스캔, 대량 엑셀 처리 및 고객용 QR 정품 인증을 통합한 B2B/B2C 플랫폼 | `Vue 3` `TypeScript` `Express` `MySQL` `Docker` |
 
 ---
 
