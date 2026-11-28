@@ -12,8 +12,8 @@
 
 <!-- Profile Views & Contact Badges -->
 <img src="https://komarev.com/ghpvc/?username=qkdeoddl12&label=Profile%20Views&color=4F46E5&style=for-the-badge" alt="Profile Views" />
-<a href="mailto:qkdeoddl12@naver.com">
-  <img src="https://img.shields.io/badge/Email-qkdeoddl12%40naver.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="mailto:qkdeoddl12@gmail.com">
+  <img src="https://img.shields.io/badge/Email-qkdeoddl12%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
@@ -27,7 +27,7 @@
 
 - 🔭 **Currently building:** [BitMatch](https://github.com/qkdeoddl12/BitMatch), [Framend](https://github.com/qkdeoddl12/Framend), [band-room](https://github.com/qkdeoddl12/band-room)
 - 💡 **Interests:** Full-Stack Web, macOS / Cross-Platform Apps, Audio & File Systems, Applied AI
-- 📫 **How to reach me:** [qkdeoddl12@naver.com](mailto:qkdeoddl12@naver.com)
+- 📫 **How to reach me:** [qkdeoddl12@gmail.com](mailto:qkdeoddl12@gmail.com)
 
 ---
 
