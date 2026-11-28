@@ -15,6 +15,12 @@
 <a href="mailto:qkdeoddl12@gmail.com">
   <img src="https://img.shields.io/badge/Email-qkdeoddl12%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
+<a href="https://homeinfo.ericwoolab.com/">
+  <img src="https://img.shields.io/badge/Live-청약나침반-144533?style=for-the-badge&logo=googlechrome&logoColor=white" alt="청약나침반" />
+</a>
+<a href="https://audio.techdigestor.com/">
+  <img src="https://img.shields.io/badge/Live-Vocal_Remover-06B6D4?style=for-the-badge&logo=audiomack&logoColor=white" alt="Free Vocal Remover" />
+</a>
 
 </div>
 
@@ -75,6 +81,17 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 </p>
+
+---
+
+### 🌐 Live Web Services
+
+직접 기획·개발하여 운영 중인 무료 웹 서비스들입니다. 로그인 없이 바로 사용해 보실 수 있습니다!
+
+| Service | What It Does | Highlights |
+| :--- | :--- | :--- |
+| **[청약나침반](https://homeinfo.ericwoolab.com/)** | 로그인 없이 **3초 만에 전국 아파트·무순위(줍줍)·임대 청약 자격과 필요 현금·DSR 대출 한도**를 계산·비교하는 부동산 청약 포털 | 청약홈 OpenAPI 실시간 동기화 · 가점/자금 시뮬레이터 · 청약 가이드 |
+| **[Free Vocal Remover](https://audio.techdigestor.com/)** | 회원가입 없이 음원 파일 업로드 또는 유튜브 링크만으로 **보컬과 반주(MR)를 AI로 분리**하고, 미리듣기 및 WAV 다운로드를 지원하는 웹 오디오 스튜디오 | No Sign-up · YouTube/File 지원 · 다국어(KO/EN/JA) · WAV 다운로드 |
 
 ---
 
