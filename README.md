@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Hi%2C%20I'm%20Eric%20Woo!&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%C2%B7%20macOS%20%26%20Mobile%20%C2%B7%20AI%20%26%20Data%20Developer&descAlignY=60&descSize=16" width="100%" />
+<img src="./assets/banner.svg" alt="Eric Woo Banner" width="100%" />
 
 <!-- Typing Animation -->
 <a href="https://github.com/qkdeoddl12">
@@ -86,4 +86,4 @@
 </div>
 
 <!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=100&section=footer" width="100%" />
+<img src="./assets/footer.svg" alt="Footer Wave" width="100%" />
