@@ -12,6 +12,9 @@
 
 <!-- Profile Views & Contact Badges -->
 <img src="https://komarev.com/ghpvc/?username=qkdeoddl12&label=Profile%20Views&color=4F46E5&style=for-the-badge" alt="Profile Views" />
+<a href="https://www.ericwoolab.com/">
+  <img src="https://img.shields.io/badge/Portfolio-ericwoolab.com-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+</a>
 <a href="mailto:qkdeoddl12@gmail.com">
   <img src="https://img.shields.io/badge/Email-qkdeoddl12%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
@@ -28,20 +31,23 @@
 
 ### 🧑‍💻 About Me
 
-**11년차 소프트웨어 엔지니어 Eric Woo**입니다.  
-지난 11년간 기업용 엔터프라이즈 시스템(MES·SCM·스마트팜)부터 모던 풀스택 웹, macOS·모바일 네이티브 앱, Rust 기반 시스템 유틸리티, 그리고 AI·데이터 자동화까지 **도메인의 경계 없이 실제 동작하는 프로덕트**를 만들어 왔습니다.
+**11년차 소프트웨어 엔지니어 우병수(Eric Woo)**입니다.  
+지난 11년간 **공공 CSAP SaaS 보안 인증 · RAG AI 챗봇**, 기업용 엔터프라이즈 시스템(MES·SCM·스마트팩토리·스마트팜)부터 모던 풀스택 웹, macOS·모바일 네이티브 앱, Rust 기반 시스템 유틸리티까지 **하드웨어 제어부터 AI SaaS까지** 도메인의 경계 없이 끝까지 완수하는 프로덕트를 만들어 왔습니다.
 
-- 🗓️ **Experience:** **11+ years** in Software Engineering (Web, Native Apps, Systems & Automation)
+- 🌐 **Portfolio & Tech Website:** [www.ericwoolab.com](https://www.ericwoolab.com/) — 대표 프로젝트 14건, 아키텍처, 경력 소개 및 외주·협업 문의
+- 🗓️ **Experience:** **11+ years** in Software Engineering (CSAP SaaS, RAG AI, Enterprise, Native Apps & IoT)
 - 🔭 **Currently building:** [BitMatch](https://github.com/qkdeoddl12/BitMatch), [Framend](https://github.com/qkdeoddl12/Framend), [band-room](https://github.com/qkdeoddl12/band-room)
-- 💡 **Focus:** End-to-End Product Architecture, High-Reliability Utilities, Applied AI
+- 💡 **Focus:** Public Cloud & CSAP SaaS, Applied RAG AI, End-to-End Product Architecture, High-Reliability Utilities
 - 📫 **How to reach me:** [qkdeoddl12@gmail.com](mailto:qkdeoddl12@gmail.com)
 
 ---
 
 ### 💼 What I've Built Over 11 Years
 
-- **Enterprise & Industrial Web Systems**
-  - 제조·물류(MES, SCM), 스마트팜 대시보드, 비주얼 플로우차트 에디터 등 다수의 B2B·업무용 웹 애플리케이션 설계 및 구축 (`Vue.js`, `Java`, `Spring`, `JavaScript`)
+- **Public Cloud SaaS & Applied AI**
+  - 공공 **CSAP SaaS** 인증 아키텍처 재설계, **RAG AI 챗봇** 및 AI 품질검수 시스템 구축 (`Python`, `FastAPI`, `LLM / RAG`, `AWS`)
+- **Enterprise, Smart Factory & IoT Control**
+  - 제조·물류(MES, SCM), 스마트팩토리 PLC·IoT 제어, 스마트팜 대시보드, 비주얼 플로우차트 에디터 등 다수의 B2B·산업용 시스템 구축 (`Vue.js`, `Java`, `Spring`, `JavaScript`)
   - **정품 인증 및 QR/바코드 유통 추적 플랫폼(CheckID)** 풀스택 구축 — 관리자 어드민, 고객용 QR 스캔 인증 웹앱, 출고·패킹 스캔 및 대량 엑셀 처리 API (`Vue 3`, `TypeScript`, `Vuetify`, `Express`, `MySQL`, `Docker`, `Nginx`)
 - **Full-Stack Web Services & Platforms**
   - 예약·정산·커뮤니티 플랫폼(`band-room`), 실시간 데이터/금융 대시보드, 웹 기반 이미지 리터칭 스튜디오 및 사내 자동화 도구 개발 (`TypeScript`, `React`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`)
