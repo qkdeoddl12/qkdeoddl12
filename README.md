@@ -112,7 +112,7 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects (Public)
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
@@ -121,9 +121,21 @@
 | **[band-room](https://github.com/qkdeoddl12/band-room)** | 합주실·개인연습실 예약, 멤버·회비 정산, 오픈 잼 모집 및 공연 티켓을 통합 관리하는 밴드 커뮤니티 플랫폼 | `JavaScript` `FastAPI` `PostgreSQL` `Docker` |
 | **[jangse-note](https://github.com/qkdeoddl12/jangse-note)** | 코스피·코스닥 장 마감을 기록하고 10거래일 뒤 전망과 실제 결과를 나란히 공개하는 한국 증시 정량 브리핑 | `Next.js` `Python` `Ollama` `Data Viz` |
 | **[chord-downbeat-demo](https://github.com/qkdeoddl12/chord-downbeat-demo)** | 코드 루트(Chord Roots)를 활용해 기타 차트의 다운비트(Downbeat)를 정교화하는 순수 Python 오디오/MIR 데모 | `Python` `MIR` `Audio Analysis` |
-| **CheckID — 정품 인증 플랫폼** *(Private)* | 브랜드·클리닉·제품 관리, QR/바코드 매핑, 출고·패킹 스캔, 대량 엑셀 처리 및 고객용 QR 정품 인증을 통합한 B2B/B2C 플랫폼 | `Vue 3` `TypeScript` `Express` `MySQL` `Docker` |
-| **Server Desk & Watch-Dog** *(Private)* | 팀용 SSH/SFTP 암호화 자격증명 워크스페이스(`C#`) 및 MySQL 8.0 실시간 성능·메모리 모니터링 대시보드(`TypeScript`) | `C#` `TypeScript` `MySQL 8.0` `SSH/SFTP` |
-| **CallDesk — 전화 상담 로깅** *(Private)* | IQ200 전화 상담 이력 관리를 위한 Windows WPF 데스크톱 클라이언트 및 ASP.NET Core 백엔드 서버 | `C#` `WPF` `ASP.NET Core` `.NET` |
+
+---
+
+### 🔒 Selected Private & Enterprise Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **CheckID — 정품 인증 플랫폼** | 브랜드·클리닉·제품 관리, QR/바코드 매핑, 출고·패킹 스캔, 대량 엑셀 처리 및 고객용 QR 정품 인증을 통합한 B2B/B2C 플랫폼 | `Vue 3` `TypeScript` `Express` `MySQL` `Docker` |
+| **Server Desk** *(terminal-passwd-manager)* | 팀용 SSH/SFTP 및 중앙 암호화 자격증명 워크스페이스 (Windows CNG TPM + SMS 2FA, AES-GCM, 호스트 키 SHA-256 고정 검증) | `C#` `WPF (.NET 10)` `Fastify` `PostgreSQL` |
+| **Watch-Dog** | MySQL 8.0 실시간 성능·활성 스레드·슬로우 쿼리·락/데드락·버퍼풀 및 장기 메모리 추이 통합 모니터링 대시보드 | `TypeScript` `MySQL 8.0` `Performance Schema` |
+| **CallDesk** | IQ200 전화 상담 이력 관리를 위한 Windows WPF 데스크톱 클라이언트 및 ASP.NET Core 백엔드 서버 | `C#` `WPF` `ASP.NET Core` `.NET` |
+| **Retouch Studio** *(photo-retouching)* | 스트릿·풍경·인물·웨딩 사진 보정 및 필름 색감을 로컬 Mac·태블릿 웹에서 무구독으로 처리하는 개인용 사진 편집기 | `Python` `Local Web UI` `Image Processing` |
+| **재즈기타 연습실** *(jazz-practice-app)* | 직접 집필한 화성학 이론 규칙을 코드로 구현해 12키 전체의 지판·보이싱·문제를 동적 생성하는 인터랙티브 연습 앱 | `JavaScript` `Music Theory Engine` `Vite` |
+| **오늘몇명** *(generator-coin)* | 별도 공용 기기 없이 인쇄 QR 스캔만으로 직원이 출퇴근을 기록하고 사장이 실시간 근무 현황을 관리하는 매장 근태 웹 | `Python` `Mobile Web` `QR Attendance` |
+| **find-bid** | 인기 카메라 재고 오픈 초단위 감지·자동 결제창 호출 및 나라장터(G2B) 입찰공고·뉴스 텔레그램 알림 자동화 도구 | `Python` `Telegram Bot` `Automation` |
 
 ---
 
