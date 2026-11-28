@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/qkdeoddl12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+end-to-end+products+from+UI+to+Systems.;Full-Stack+Web+%C2%B7+macOS+Native+%C2%B7+Rust+%26+AI.;Turning+everyday+problems+into+clean+software." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=11%2B+years+building+web%2C+native+apps%2C+and+systems.;Enterprise+B2B+%C2%B7+Full-Stack+Web+%C2%B7+macOS+%26+Rust.;Turning+complex+problems+into+reliable+products." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,12 +22,26 @@
 
 ### 🧑‍💻 About Me
 
-안녕하세요! 실생활의 불편함을 직접 해결하는 프로덕트를 만드는 개발자 **Eric Woo**입니다.  
-웹(Frontend & Backend)부터 macOS·모바일 네이티브 앱, Rust 기반 시스템 유틸리티, 그리고 AI/데이터 파이프라인까지 **서비스의 처음과 끝(End-to-End)**을 설계하고 구현합니다.
+**11년차 소프트웨어 엔지니어 Eric Woo**입니다.  
+지난 11년간 기업용 엔터프라이즈 시스템(MES·SCM·스마트팜)부터 모던 풀스택 웹, macOS·모바일 네이티브 앱, Rust 기반 시스템 유틸리티, 그리고 AI·데이터 자동화까지 **도메인의 경계 없이 실제 동작하는 프로덕트**를 만들어 왔습니다.
 
+- 🗓️ **Experience:** **11+ years** in Software Engineering (Web, Native Apps, Systems & Automation)
 - 🔭 **Currently building:** [BitMatch](https://github.com/qkdeoddl12/BitMatch), [Framend](https://github.com/qkdeoddl12/Framend), [band-room](https://github.com/qkdeoddl12/band-room)
-- 💡 **Interests:** Full-Stack Web, macOS / Cross-Platform Apps, Audio & File Systems, Applied AI
+- 💡 **Focus:** End-to-End Product Architecture, High-Reliability Utilities, Applied AI
 - 📫 **How to reach me:** [qkdeoddl12@gmail.com](mailto:qkdeoddl12@gmail.com)
+
+---
+
+### 💼 What I've Built Over 11 Years
+
+- **Enterprise & Industrial Web Systems**
+  - 제조·물류(MES, SCM), 스마트팜 대시보드, 비주얼 플로우차트 에디터 등 다수의 B2B·업무용 웹 애플리케이션 설계 및 구축 (`Vue.js`, `Java`, `Spring`, `JavaScript`)
+- **Full-Stack Web Services & Platforms**
+  - 예약·정산·커뮤니티 플랫폼(`band-room`), 실시간 데이터/금융 대시보드, 웹 기반 이미지 리터칭 스튜디오 및 사내 자동화 도구 개발 (`TypeScript`, `React`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`)
+- **macOS Native & Cross-Platform System Utilities**
+  - Core Audio 기반 Bit-Perfect DAC 동기화 앱(`BitMatch`), 카메라 SD 카드 읽기 전용 데이터/영상 복구 툴(`Framend`) 등 성능과 안정성이 중요한 네이티브 앱 개발 (`Swift`, `SwiftUI`, `Rust`, `Tauri`)
+- **Mobile, Education & Applied AI / Automation**
+  - 인터랙티브 학습·연습 앱, 콘텐츠 자동화 파이프라인 및 데이터 기반 의사결정 도구 구현 (`Python`, `PyTorch`, `Mobile Web/App`)
 
 ---
 
