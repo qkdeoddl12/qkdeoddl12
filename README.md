@@ -54,8 +54,8 @@
   - **정품 인증 및 QR/바코드 유통 추적 플랫폼(CheckID)** 풀스택 구축 — 관리자 어드민, 고객용 QR 스캔 인증 웹앱, 출고·패킹 스캔 및 대량 엑셀 처리 API (`Vue 3`, `TypeScript`, `Vuetify`, `Express`, `MySQL`, `Docker`, `Nginx`)
 - **Full-Stack Web Services & Platforms**
   - 예약·정산·커뮤니티 플랫폼(`band-room`), 실시간 데이터/금융 대시보드, 웹 기반 이미지 리터칭 스튜디오 및 사내 자동화 도구 개발 (`TypeScript`, `React`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`)
-- **macOS Native & Cross-Platform System Utilities**
-  - Core Audio 기반 Bit-Perfect DAC 동기화 앱(`BitMatch`), 카메라 SD 카드 읽기 전용 데이터/영상 복구 툴(`Framend`), 팀용 SSH·SFTP 및 암호화 자격증명 워크스페이스(`Server Desk`) 등 성능·보안 중심 네이티브/데스크톱 앱 개발 (`Swift`, `SwiftUI`, `Rust`, `Tauri`, `C#`)
+- **macOS & Windows Native / Desktop Utilities**
+  - Core Audio 기반 Bit-Perfect DAC 동기화 앱(`BitMatch`), 카메라 SD 카드 읽기 전용 데이터/영상 복구 툴(`Framend`), 팀용 SSH·SFTP 및 암호화 자격증명 워크스페이스(`Server Desk`), Windows WPF + ASP.NET Core 기반 전화 상담 로깅 시스템(`CallDesk`) 등 네이티브/데스크톱 앱 개발 (`Swift`, `SwiftUI`, `Rust`, `Tauri`, `C#`, `WPF`, `.NET`)
 - **Monitoring, Automation & Audio / MIR**
   - MySQL 8.0 실시간 성능·장기 메모리 대시보드(`watch-dog`), G2B 입찰·재고 모니터링 텔레그램 봇(`find-bid`), 코드 루트 기반 오디오 다운비트 추적(`chord-downbeat-demo`), 인터랙티브 학습·연습 앱 구현 (`Python`, `TypeScript`, `PyTorch`)
 
@@ -81,6 +81,7 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET / ASP.NET Core" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -122,6 +123,7 @@
 | **[chord-downbeat-demo](https://github.com/qkdeoddl12/chord-downbeat-demo)** | 코드 루트(Chord Roots)를 활용해 기타 차트의 다운비트(Downbeat)를 정교화하는 순수 Python 오디오/MIR 데모 | `Python` `MIR` `Audio Analysis` |
 | **CheckID — 정품 인증 플랫폼** *(Private)* | 브랜드·클리닉·제품 관리, QR/바코드 매핑, 출고·패킹 스캔, 대량 엑셀 처리 및 고객용 QR 정품 인증을 통합한 B2B/B2C 플랫폼 | `Vue 3` `TypeScript` `Express` `MySQL` `Docker` |
 | **Server Desk & Watch-Dog** *(Private)* | 팀용 SSH/SFTP 암호화 자격증명 워크스페이스(`C#`) 및 MySQL 8.0 실시간 성능·메모리 모니터링 대시보드(`TypeScript`) | `C#` `TypeScript` `MySQL 8.0` `SSH/SFTP` |
+| **CallDesk — 전화 상담 로깅** *(Private)* | IQ200 전화 상담 이력 관리를 위한 Windows WPF 데스크톱 클라이언트 및 ASP.NET Core 백엔드 서버 | `C#` `WPF` `ASP.NET Core` `.NET` |
 
 ---
 
