@@ -55,9 +55,9 @@
 - **Full-Stack Web Services & Platforms**
   - 예약·정산·커뮤니티 플랫폼(`band-room`), 실시간 데이터/금융 대시보드, 웹 기반 이미지 리터칭 스튜디오 및 사내 자동화 도구 개발 (`TypeScript`, `React`, `Python`, `FastAPI`, `PostgreSQL`, `Docker`)
 - **macOS Native & Cross-Platform System Utilities**
-  - Core Audio 기반 Bit-Perfect DAC 동기화 앱(`BitMatch`), 카메라 SD 카드 읽기 전용 데이터/영상 복구 툴(`Framend`) 등 성능과 안정성이 중요한 네이티브 앱 개발 (`Swift`, `SwiftUI`, `Rust`, `Tauri`)
-- **Mobile, Education & Applied AI / Automation**
-  - 인터랙티브 학습·연습 앱, 콘텐츠 자동화 파이프라인 및 데이터 기반 의사결정 도구 구현 (`Python`, `PyTorch`, `Mobile Web/App`)
+  - Core Audio 기반 Bit-Perfect DAC 동기화 앱(`BitMatch`), 카메라 SD 카드 읽기 전용 데이터/영상 복구 툴(`Framend`), 팀용 SSH·SFTP 및 암호화 자격증명 워크스페이스(`Server Desk`) 등 성능·보안 중심 네이티브/데스크톱 앱 개발 (`Swift`, `SwiftUI`, `Rust`, `Tauri`, `C#`)
+- **Monitoring, Automation & Audio / MIR**
+  - MySQL 8.0 실시간 성능·장기 메모리 대시보드(`watch-dog`), G2B 입찰·재고 모니터링 텔레그램 봇(`find-bid`), 코드 루트 기반 오디오 다운비트 추적(`chord-downbeat-demo`), 인터랙티브 학습·연습 앱 구현 (`Python`, `TypeScript`, `PyTorch`)
 
 ---
 
@@ -80,6 +80,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -106,7 +107,7 @@
 | :--- | :--- | :--- |
 | **[청약나침반](https://homeinfo.ericwoolab.com/)** | 로그인 없이 **3초 만에 전국 아파트·무순위(줍줍)·임대 청약 자격과 필요 현금·DSR 대출 한도**를 계산·비교하는 부동산 청약 포털 | 청약홈 OpenAPI 실시간 동기화 · 가점/자금 시뮬레이터 · 청약 가이드 |
 | **[Free Vocal Remover](https://audio.techdigestor.com/)** | 회원가입 없이 음원 파일 업로드 또는 유튜브 링크만으로 **보컬과 반주(MR)를 AI로 분리**하고, 미리듣기 및 WAV 다운로드를 지원하는 웹 오디오 스튜디오 | No Sign-up · YouTube/File 지원 · 다국어(KO/EN/JA) · WAV 다운로드 |
-| **[장세 노트](https://stocknews.ericwoolab.com/)** | 코스피·코스닥·KODEX 200 일일 정량 분석, 20만+ 시그널 백테스트 실험실 및 10거래일 사후 채점판을 투명하게 공개하는 증시 리포트 | Next.js · 로컬 LLM(Ollama) 브리핑 · DART 공시 · SVG 차트 |
+| **[장세 노트](https://stocknews.ericwoolab.com/)** | 코스피·코스닥·KODEX 200 일일 정량 분석, 20만+ 시그널 백테스트 실험실 및 10거래일 사후 채점판을 투명하게 공개하는 증시 리포트 ([GitHub](https://github.com/qkdeoddl12/jangse-note)) | Next.js · 로컬 LLM(Ollama) 브리핑 · DART 공시 · SVG 차트 |
 
 ---
 
@@ -117,7 +118,10 @@
 | **[BitMatch](https://github.com/qkdeoddl12/BitMatch)** | Apple Music, Spotify, YouTube 등에서 재생 중인 음원의 샘플레이트와 비트 뎁스에 맞춰 DAC 출력을 자동 동기화하는 macOS 메뉴바 앱 | `Swift` `SwiftUI` `Core Audio` |
 | **[Framend](https://github.com/qkdeoddl12/Framend)** | 카메라 SD 카드 이미지에서 사진, 파일 및 재생 가능한 영상 세그먼트를 읽기 전용으로 안전하게 복구하는 macOS/Windows 로컬 복구 도구 | `Rust` `Tauri` `exFAT` |
 | **[band-room](https://github.com/qkdeoddl12/band-room)** | 합주실·개인연습실 예약, 멤버·회비 정산, 오픈 잼 모집 및 공연 티켓을 통합 관리하는 밴드 커뮤니티 플랫폼 | `JavaScript` `FastAPI` `PostgreSQL` `Docker` |
+| **[jangse-note](https://github.com/qkdeoddl12/jangse-note)** | 코스피·코스닥 장 마감을 기록하고 10거래일 뒤 전망과 실제 결과를 나란히 공개하는 한국 증시 정량 브리핑 | `Next.js` `Python` `Ollama` `Data Viz` |
+| **[chord-downbeat-demo](https://github.com/qkdeoddl12/chord-downbeat-demo)** | 코드 루트(Chord Roots)를 활용해 기타 차트의 다운비트(Downbeat)를 정교화하는 순수 Python 오디오/MIR 데모 | `Python` `MIR` `Audio Analysis` |
 | **CheckID — 정품 인증 플랫폼** *(Private)* | 브랜드·클리닉·제품 관리, QR/바코드 매핑, 출고·패킹 스캔, 대량 엑셀 처리 및 고객용 QR 정품 인증을 통합한 B2B/B2C 플랫폼 | `Vue 3` `TypeScript` `Express` `MySQL` `Docker` |
+| **Server Desk & Watch-Dog** *(Private)* | 팀용 SSH/SFTP 암호화 자격증명 워크스페이스(`C#`) 및 MySQL 8.0 실시간 성능·메모리 모니터링 대시보드(`TypeScript`) | `C#` `TypeScript` `MySQL 8.0` `SSH/SFTP` |
 
 ---
 
